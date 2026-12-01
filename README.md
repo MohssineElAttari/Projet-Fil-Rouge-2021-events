@@ -1,3 +1,6 @@
+> **Events platform (Laravel)** — multi-profile event management web app built as the 2021 capstone project ("projet fil rouge").
+> Author: [Mohssine Elattari](https://m-elattari.com/en/) · Project page: https://m-elattari.com/en/projects/events-platform/
+
 <h1> Projet Fil Rouge 2021 events </h1>
 <img src="/Screenshot/fil-rouge.png"/>
 <br>
